@@ -6,7 +6,88 @@
     
     <title>Mi Primer Post | My Blog de computo Site</title>
     <meta name="viewport" content="width=device-width,minimum-scale=1">
-    <meta name="description" content="">
+    <meta name="description" content="Perfecto 🙌. Te muestro cómo dejar tu blog de Hugo en GitHub Pages con un dominio personalizado principal (ej. luisa3042.com) y que tanto www.luisa3042.com como blog.luisa3042.com redirijan hacia él.
+
+🔧 1. Configuración de DNS
+En el panel de tu proveedor de dominio, crea estos registros:
+Para el dominio raíz (luisa3042.com)
+
+  
+      
+          Tipo
+          Host
+          Valor
+          TTL
+      
+  
+  
+      
+          A
+          @
+          185.199.108.153
+          Auto
+      
+      
+          A
+          @
+          185.199.109.153
+          Auto
+      
+      
+          A
+          @
+          185.199.110.153
+          Auto
+      
+      
+          A
+          @
+          185.199.111.153
+          Auto
+      
+  
+
+Para www.luisa3042.com
+
+  
+      
+          Tipo
+          Host
+          Valor
+          TTL
+      
+  
+  
+      
+          CNAME
+          www
+          luisa3042.github.io
+          Auto
+      
+  
+
+Para blog.luisa3042.com
+
+  
+      
+          Tipo
+          Host
+          Valor
+          TTL
+      
+  
+  
+      
+          CNAME
+          blog
+          luisa3042.github.io
+          Auto
+      
+  
+
+
+📂 2. Archivo CNAME en tu repo
+En la raíz de tu repositorio luisa3042.github.io, crea un archivo llamado CNAME con este contenido:">
     <meta name="generator" content="Hugo 0.151.2">
     
     
@@ -38,6 +119,9 @@
     <meta property="og:url" content="https://luisa3042.github.io/posts/mi-primer-post/">
   <meta property="og:site_name" content="My Blog de computo Site">
   <meta property="og:title" content="Mi Primer Post">
+  <meta property="og:description" content="Perfecto 🙌. Te muestro cómo dejar tu blog de Hugo en GitHub Pages con un dominio personalizado principal (ej. luisa3042.com) y que tanto www.luisa3042.com como blog.luisa3042.com redirijan hacia él.
+🔧 1. Configuración de DNS En el panel de tu proveedor de dominio, crea estos registros:
+Para el dominio raíz (luisa3042.com) Tipo Host Valor TTL A @ 185.199.108.153 Auto A @ 185.199.109.153 Auto A @ 185.199.110.153 Auto A @ 185.199.111.153 Auto Para www.luisa3042.com Tipo Host Valor TTL CNAME www luisa3042.github.io Auto Para blog.luisa3042.com Tipo Host Valor TTL CNAME blog luisa3042.github.io Auto 📂 2. Archivo CNAME en tu repo En la raíz de tu repositorio luisa3042.github.io, crea un archivo llamado CNAME con este contenido:">
   <meta property="og:locale" content="es">
   <meta property="og:type" content="article">
     <meta property="article:section" content="posts">
@@ -45,10 +129,17 @@
     <meta property="article:modified_time" content="2025-10-22T08:36:05-05:00">
 
   <meta itemprop="name" content="Mi Primer Post">
+  <meta itemprop="description" content="Perfecto 🙌. Te muestro cómo dejar tu blog de Hugo en GitHub Pages con un dominio personalizado principal (ej. luisa3042.com) y que tanto www.luisa3042.com como blog.luisa3042.com redirijan hacia él.
+🔧 1. Configuración de DNS En el panel de tu proveedor de dominio, crea estos registros:
+Para el dominio raíz (luisa3042.com) Tipo Host Valor TTL A @ 185.199.108.153 Auto A @ 185.199.109.153 Auto A @ 185.199.110.153 Auto A @ 185.199.111.153 Auto Para www.luisa3042.com Tipo Host Valor TTL CNAME www luisa3042.github.io Auto Para blog.luisa3042.com Tipo Host Valor TTL CNAME blog luisa3042.github.io Auto 📂 2. Archivo CNAME en tu repo En la raíz de tu repositorio luisa3042.github.io, crea un archivo llamado CNAME con este contenido:">
   <meta itemprop="datePublished" content="2025-10-22T08:36:05-05:00">
   <meta itemprop="dateModified" content="2025-10-22T08:36:05-05:00">
+  <meta itemprop="wordCount" content="240">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Mi Primer Post">
+  <meta name="twitter:description" content="Perfecto 🙌. Te muestro cómo dejar tu blog de Hugo en GitHub Pages con un dominio personalizado principal (ej. luisa3042.com) y que tanto www.luisa3042.com como blog.luisa3042.com redirijan hacia él.
+🔧 1. Configuración de DNS En el panel de tu proveedor de dominio, crea estos registros:
+Para el dominio raíz (luisa3042.com) Tipo Host Valor TTL A @ 185.199.108.153 Auto A @ 185.199.109.153 Auto A @ 185.199.110.153 Auto A @ 185.199.111.153 Auto Para www.luisa3042.com Tipo Host Valor TTL CNAME www luisa3042.github.io Auto Para blog.luisa3042.com Tipo Host Valor TTL CNAME blog luisa3042.github.io Auto 📂 2. Archivo CNAME en tu repo En la raíz de tu repositorio luisa3042.github.io, crea un archivo llamado CNAME con este contenido:">
 
       
     
@@ -103,7 +194,116 @@
       
       
     </header>
-    <div class="nested-copy-line-height lh-copy serif f4 nested-links mid-gray pr4-l w-two-thirds-l"><ul class="pa0">
+    <div class="nested-copy-line-height lh-copy serif f4 nested-links mid-gray pr4-l w-two-thirds-l"><p>Perfecto 🙌. Te muestro cómo dejar tu blog de Hugo en <strong>GitHub Pages</strong> con un <strong>dominio personalizado principal</strong> (ej. <code>luisa3042.com</code>) y que tanto <code>www.luisa3042.com</code> como <code>blog.luisa3042.com</code> redirijan hacia él.</p>
+<hr>
+<h2 id="-1-configuración-de-dns">🔧 1. Configuración de DNS</h2>
+<p>En el panel de tu proveedor de dominio, crea estos registros:</p>
+<h3 id="para-el-dominio-raíz-luisa3042com">Para el dominio raíz (<code>luisa3042.com</code>)</h3>
+<table>
+  <thead>
+      <tr>
+          <th>Tipo</th>
+          <th>Host</th>
+          <th>Valor</th>
+          <th>TTL</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>A</td>
+          <td>@</td>
+          <td>185.199.108.153</td>
+          <td>Auto</td>
+      </tr>
+      <tr>
+          <td>A</td>
+          <td>@</td>
+          <td>185.199.109.153</td>
+          <td>Auto</td>
+      </tr>
+      <tr>
+          <td>A</td>
+          <td>@</td>
+          <td>185.199.110.153</td>
+          <td>Auto</td>
+      </tr>
+      <tr>
+          <td>A</td>
+          <td>@</td>
+          <td>185.199.111.153</td>
+          <td>Auto</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="para-wwwluisa3042com">Para <code>www.luisa3042.com</code></h3>
+<table>
+  <thead>
+      <tr>
+          <th>Tipo</th>
+          <th>Host</th>
+          <th>Valor</th>
+          <th>TTL</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>CNAME</td>
+          <td>www</td>
+          <td>luisa3042.github.io</td>
+          <td>Auto</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="para-blogluisa3042com">Para <code>blog.luisa3042.com</code></h3>
+<table>
+  <thead>
+      <tr>
+          <th>Tipo</th>
+          <th>Host</th>
+          <th>Valor</th>
+          <th>TTL</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>CNAME</td>
+          <td>blog</td>
+          <td>luisa3042.github.io</td>
+          <td>Auto</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="-2-archivo-cname-en-tu-repo">📂 2. Archivo <code>CNAME</code> en tu repo</h2>
+<p>En la raíz de tu repositorio <code>luisa3042.github.io</code>, crea un archivo llamado <strong><code>CNAME</code></strong> con este contenido:</p>
+<pre tabindex="0"><code>luisa3042.com
+</code></pre><p>👉 Esto le dice a GitHub Pages que el dominio principal es <code>luisa3042.com</code>.<br>
+GitHub automáticamente redirigirá <code>www.luisa3042.com</code> y <code>blog.luisa3042.com</code> hacia él.</p>
+<hr>
+<h2 id="-3-configuración-en-github">⚙️ 3. Configuración en GitHub</h2>
+<ol>
+<li>Ve a tu repo → <em>Settings</em> → <em>Pages</em>.</li>
+<li>En <strong>Custom domain</strong>, escribe <code>luisa3042.com</code>.</li>
+<li>Guarda y activa <strong>Enforce HTTPS</strong>.</li>
+</ol>
+<hr>
+<h2 id="-4-resultado">🌐 4. Resultado</h2>
+<ul>
+<li>Tu blog estará disponible en:
+<pre tabindex="0"><code>https://luisa3042.com/
+</code></pre></li>
+<li>Y tanto <code>https://www.luisa3042.com/</code> como <code>https://blog.luisa3042.com/</code> redirigirán automáticamente al dominio principal.</li>
+</ul>
+<hr>
+<h2 id="-resumen">📌 Resumen</h2>
+<ul>
+<li><strong>DNS</strong>: A records para el dominio raíz + CNAME para <code>www</code> y <code>blog</code>.</li>
+<li><strong>Repo</strong>: archivo <code>CNAME</code> con <code>luisa3042.com</code>.</li>
+<li><strong>GitHub Pages</strong>: configurado con dominio personalizado y HTTPS.</li>
+</ul>
+<hr>
+<p>👉 ¿Quieres que te prepare también un <strong>checklist de verificación</strong> (con comandos y pasos) para confirmar que todo está bien configurado y detectar rápido si algo falla en la propagación de DNS o en GitHub Pages?</p>
+<ul class="pa0">
   
 </ul>
 <div class="mt6 instapaper_ignoref">

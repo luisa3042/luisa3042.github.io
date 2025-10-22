@@ -104,7 +104,88 @@
       </a>
     </h1>
     <div class="nested-links f5 lh-copy nested-copy-line-height">
-      
+      <p>Perfecto 🙌. Te muestro cómo dejar tu blog de Hugo en <strong>GitHub Pages</strong> con un <strong>dominio personalizado principal</strong> (ej. <code>luisa3042.com</code>) y que tanto <code>www.luisa3042.com</code> como <code>blog.luisa3042.com</code> redirijan hacia él.</p>
+<hr>
+<h2 id="-1-configuración-de-dns">🔧 1. Configuración de DNS</h2>
+<p>En el panel de tu proveedor de dominio, crea estos registros:</p>
+<h3 id="para-el-dominio-raíz-luisa3042com">Para el dominio raíz (<code>luisa3042.com</code>)</h3>
+<table>
+  <thead>
+      <tr>
+          <th>Tipo</th>
+          <th>Host</th>
+          <th>Valor</th>
+          <th>TTL</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>A</td>
+          <td>@</td>
+          <td>185.199.108.153</td>
+          <td>Auto</td>
+      </tr>
+      <tr>
+          <td>A</td>
+          <td>@</td>
+          <td>185.199.109.153</td>
+          <td>Auto</td>
+      </tr>
+      <tr>
+          <td>A</td>
+          <td>@</td>
+          <td>185.199.110.153</td>
+          <td>Auto</td>
+      </tr>
+      <tr>
+          <td>A</td>
+          <td>@</td>
+          <td>185.199.111.153</td>
+          <td>Auto</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="para-wwwluisa3042com">Para <code>www.luisa3042.com</code></h3>
+<table>
+  <thead>
+      <tr>
+          <th>Tipo</th>
+          <th>Host</th>
+          <th>Valor</th>
+          <th>TTL</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>CNAME</td>
+          <td>www</td>
+          <td>luisa3042.github.io</td>
+          <td>Auto</td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="para-blogluisa3042com">Para <code>blog.luisa3042.com</code></h3>
+<table>
+  <thead>
+      <tr>
+          <th>Tipo</th>
+          <th>Host</th>
+          <th>Valor</th>
+          <th>TTL</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td>CNAME</td>
+          <td>blog</td>
+          <td>luisa3042.github.io</td>
+          <td>Auto</td>
+      </tr>
+  </tbody>
+</table>
+<hr>
+<h2 id="-2-archivo-cname-en-tu-repo">📂 2. Archivo <code>CNAME</code> en tu repo</h2>
+<p>En la raíz de tu repositorio <code>luisa3042.github.io</code>, crea un archivo llamado <strong><code>CNAME</code></strong> con este contenido:</p>
     </div>
     <a href="/posts/mi-primer-post/" class="ba b--moon-gray bg-light-gray br2 color-inherit dib f7 hover-bg-moon-gray link mt2 ph2 pv1">read more</a>
   </div>
